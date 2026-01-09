@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grocery Store by Cyber Warriors</title>
+    <link rel="icon" href="images/favicon.png">
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <a href="#" class="logo"
+        ><i class="fa-solid fa-basket-shopping"></i>grocery</a
+      >
+      <nav class="navbar">
+        <a href="#home">home</a>
+        <a href="#features">features</a>
+        <a href="#products">products</a>
+        <a href="#categories">categories</a>
+        <a href="#reviews">reviews</a>
+        <a href="#blogs">blogs</a>
+      </nav>
+
+      <div class="icons">
+        <div class="fa-solid fa-bars" id="menu-btn"></div>
+        <div class="fa-solid fa-magnifying-glass" id="search-btn"></div>
+        <div class="fa-solid fa-cart-shopping" id="cart-btn"></div>
+        <div class="fa-regular fa-user" id="login-btn"></div>
+      </div>
+
+      <form class="searchform">
+        <input type="search" id="search-box" placeholder="Search Here ...." />
+        <label for="search-box" class="fa-solid fa-magnifying-glass"></label>
+      </form>
+
+      <div class="shopping-cart">
+        <div class="box">
+          <i class="fa-solid fa-trash"></i>
+          <img src="images/cart-img-1.png" alt="" />
+          <div class="content">
+            <h3>watermelon</h3>
+            <span class="price">$5.99/-</span>
+            <span class="quantity">Qty : 1</span>
+          </div>
+        </div>
+
+        <div class="box">
+          <i class="fa-solid fa-trash"></i>
+          <img src="images/cart-img-2.png" alt="" />
+          <div class="content">
+            <h3>Onion</h3>
+            <span class="price">$6.99/-</span>
+            <span class="quantity">Qty : 2</span>
+          </div>
+        </div>
+
+        <div class="box">
+          <i class="fa-solid fa-trash"></i>
+          <img src="images/cart-img-3.png" alt="" />
+          <div class="content">
+            <h3>Chicken</h3>
+            <span class="price">$7.99/-</span>
+            <span class="quantity">Qty : 3</span>
+          </div>
+        </div>
+
+        <div class="total">total : $20.97/-</div>
+        <a href="#" class="btn">Checkout</a>
+      </div>
+
+      <div class="login">
+        <h2>LOGIN NOW</h2>
+        <div class="inputform">
+          <input type="text" placeholder="your email" />
+        </div>
+        <div class="inputform">
+          <input type="text" placeholder="your password" />
+        </div>
+
+        <div class="content">
+          <h4>Forgot Your Password</h4>
+          <a href="#">Click Here</a>
+        </div>
+        <div class="content">
+          <h4>Don't Have An Account</h4>
+          <a href="#">Create New</a>
+        </div>
+        <a href="#" class="btn">Login Now</a>
+      </div>
+    </header>
+
+    <!-- ================= header section end ================= -->
+
+    <!-- ================banner section start ============== -->
+    <section class="home" id="home">
+      <div class="content">
+        <h3>Fresh And <span>Orgnaic</span> Product For You</h3>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla,
+          perferendis nam sed ducimus voluptas consectetur harum illo animi
+          deleniti ex!
+        </p>
+
+        <a href="#" class="btn">Shop Now</a>
+      </div>
+    </section>
+
+    <!-- ================banner section end ============== -->
+
+    <!-- ================Feature section start ============== -->
+    <section class="features" id="features">
+      <h1 class="heading">Our <span>features</span></h1>
+
+      <div class="box-container">
+        <div class="box">
+          <img src="images/feature-img-1.png" alt="" />
+          <h3>fresh and organic</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt,
+            voluptates?
+          </p>
+          <a href="#" class="btn">readmore</a>
+        </div>
+
+        <div class="box">
+          <img src="images/feature-img-2.png" alt="" />
+          <h3>fresh and organic</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt,
+            voluptates?
+          </p>
+          <a href="#" class="btn">readmore</a>
+        </div>
+
+        <div class="box">
+          <img src="images/feature-img-3.png" alt="" />
+          <h3>fresh and organic</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt,
+            voluptates?
+          </p>
+          <a href="#" class="btn">readmore</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================Feature section end ============== -->
+
+    <!-- ================product section start ============== -->
+    <section class="products" id="products">
+      <h1 class="heading">our <span>products</span></h1>
+
+      <div class="swiper myswiper product-slider">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide box">
+            <img src="images/product-1.png" alt="" />
+            <h1>fresh orange</h1>
+            <div class="price">$12.99/- - 15.99/-</div>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half"></i>
+            </div>
+            <a href="#" class="btn">add to cart</a>
+          </div>
+
+          <div class="swiper-slide box">
+            <img src="images/product-2.png" alt="" />
+            <h1>fresh orange</h1>
+            <div class="price">$12.99/- - 15.99/-</div>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half"></i>
+            </div>
+            <a href="#" class="btn">add to cart</a>
+          </div>
+
+          <div class="swiper-slide box">
+            <img src="images/product-3.png" alt="" />
+            <h1>fresh orange</h1>
+            <div class="price">$12.99/- - 15.99/-</div>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half"></i>
+            </div>
+            <a href="#" class="btn">add to cart</a>
+          </div>
+
+          <div class="swiper-slide box">
+            <img src="images/product-4.png" alt="" />
+            <h1>fresh orange</h1>
+            <div class="price">$12.99/- - 15.99/-</div>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half"></i>
+            </div>
+            <a href="#" class="btn">add to cart</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="swiper myswiper product-slider">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide box">
+            <img src="images/product-5.png" alt="" />
+            <h1>fresh orange</h1>
+            <div class="price">$12.99/- - 15.99/-</div>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half"></i>
+            </div>
+            <a href="#" class="btn">add to cart</a>
+          </div>
+
+          <div class="swiper-slide box">
+            <img src="images/product-6.png" alt="" />
+            <h1>fresh orange</h1>
+            <div class="price">$12.99/- - 15.99/-</div>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half"></i>
+            </div>
+            <a href="#" class="btn">add to cart</a>
+          </div>
+
+          <div class="swiper-slide box">
+            <img src="images/product-7.png" alt="" />
+            <h1>fresh orange</h1>
+            <div class="price">$12.99/- - 15.99/-</div>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half"></i>
+            </div>
+            <a href="#" class="btn">add to cart</a>
+          </div>
+
+          <div class="swiper-slide box">
+            <img src="images/product-8.png" alt="" />
+            <h1>fresh orange</h1>
+            <div class="price">$12.99/- - 15.99/-</div>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half"></i>
+            </div>
+            <a href="#" class="btn">add to cart</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================product section end ============== -->
+    <!-- ================categories section start ============== -->
+
+    <section class="categories" id="categories">
+      <h1 class="heading">product <span>categories</span></h1>
+
+      <div class="box-container">
+        <div class="box">
+          <img src="images/cat-1.png" alt="" />
+          <h3>Vegetables</h3>
+          <p>Upto 45% Off</p>
+          <a href="#" class="btn">shop now</a>
+        </div>
+        <div class="box">
+          <img src="images/cat-2.png" alt="" />
+          <h3>Fresh Fruits</h3>
+          <p>Upto 45% Off</p>
+          <a href="#" class="btn">shop now</a>
+        </div>
+        <div class="box">
+          <img src="images/cat-3.png" alt="" />
+          <h3>Dairy Products</h3>
+          <p>Upto 45% Off</p>
+          <a href="#" class="btn">shop now</a>
+        </div>
+        <div class="box">
+          <img src="images/cat-4.png" alt="" />
+          <h3>Vegetables</h3>
+          <p>Upto 45% Off</p>
+          <a href="#" class="btn">shop now</a>
+        </div>
+      </div>
+    </section>
+    <!-- ================categories section end ============== -->
+
+    <!-- ================review section end ============== -->
+    <section class="review" id="reviews">
+      <h1 class="heading">customers <span>review</span></h1>
+
+      <div class="swiper review-slider">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide box">
+            <img src="images/pic-1.png" alt="" />
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati
+              magnam suscipit architecto. Beatae, laborum illum?
+            </p>
+            <h3>john Deo</h3>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half"></i>
+            </div>
+          </div>
+
+          <div class="swiper-slide box">
+            <img src="images/pic-2.png" alt="" />
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati
+              magnam suscipit architecto. Beatae, laborum illum?
+            </p>
+            <h3>Aliya Awais</h3>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half"></i>
+            </div>
+          </div>
+
+          <div class="swiper-slide box">
+            <img src="images/pic-3.png" alt="" />
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati
+              magnam suscipit architecto. Beatae, laborum illum?
+            </p>
+            <h3>James Anderson</h3>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half"></i>
+            </div>
+          </div>
+
+          <div class="swiper-slide box">
+            <img src="images/pic-4.png" alt="" />
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati
+              magnam suscipit architecto. Beatae, laborum illum?
+            </p>
+            <h3>kritti kapoor</h3>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================reviews section end ============== -->
+
+    <!-- ================blogs section start ============== -->
+    <section class="blogs" id="blogs">
+      <h1 class="heading">our <span>blogs</span></h1>
+
+      <div class="box-container">
+        <div class="box">
+          <img src="images/blog-1.jpg" alt="" />
+          <div class="content">
+            <div class="icons">
+              <a href="#"><i class="fa-solid fa-user"></i>By User</a>
+              <a href="#"><i class="fa-solid fa-calendar"></i>26th Oct,2024</a>
+            </div>
+            <h3>Fresh and organic vegetables and fruits</h3>
+            <p>
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Et,
+              assumenda?
+            </p>
+            <a href="#" class="btn">Read More</a>
+          </div>
+        </div>
+
+        <div class="box">
+          <img src="images/blog-2.jpg" alt="" />
+          <div class="content">
+            <div class="icons">
+              <a href="#"><i class="fa-solid fa-user"></i> By User</a>
+              <a href="#"><i class="fa-solid fa-calendar"></i> 26th Oct,2024</a>
+            </div>
+            <h3>Fresh and organic vegetables and fruits</h3>
+            <p>
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Et,
+              assumenda?
+            </p>
+            <a href="#" class="btn">Read More</a>
+          </div>
+        </div>
+
+        <div class="box">
+          <img src="images/blog-3.jpg" alt="" />
+          <div class="content">
+            <div class="icons">
+              <a href="#"><i class="fa-solid fa-user"></i>By User</a>
+              <a href="#"><i class="fa-solid fa-calendar"></i>26th Oct,2024</a>
+            </div>
+            <h3>Fresh and organic vegetables and fruits</h3>
+            <p>
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Et,
+              assumenda?
+            </p>
+            <a href="#" class="btn">Read More</a>
+          </div>
+        </div>
+
+        
+        </div>
+      </div>
+    </section>
+
+    <!-- ================blog section end ============== -->
+
+
+    <!-- ================footer section start ============== -->
+      <section class="footer">
+        <div class="box-container">
+          <div class="box">
+            <h3>groco <i class="fa-solid fa-basket-shopping"></i> </h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem rerum dignissimos quas reprehenderit.</p>
+            <div class="share">
+              <a href="#" class="fa-brands fa-facebook"></a>
+              <a href="#" class="fa-brands fa-twitter"></a>
+              <a href="#" class="fa-brands fa-instagram"></a>
+              <a href="#" class="fa-brands fa-linkedin"></a>
+            </div>
+          </div>
+
+          <div class="box">
+            <h3>Contact info</h3>
+              <a href="#"><i class="fa-solid fa-phone"></i> +123-456-7890</a>
+              <a href="#"><i class="fa-solid fa-phone"></i> +111-223-0008</a>
+              <a href="#"><i class="fa-solid fa-envelope"></i> grocery123@gmail.com</a>
+              <a href="#"><i class="fa-solid fa-location-dot"></i> Rawalpindi, Pakistan</a>
+            
+          </div>
+
+          <div class="box">
+            <h3>quick links</h3>
+            <a href="#"><i class="fa-solid fa-arrow-right"></i>home</a>
+            <a href="#"><i class="fa-solid fa-arrow-right"></i>features</a>
+            <a href="#"><i class="fa-solid fa-arrow-right"></i>products</a>
+            <a href="#"><i class="fa-solid fa-arrow-right"></i>categories</a>
+            <a href="#"><i class="fa-solid fa-arrow-right"></i>blogs</a>
+            <a href="#"><i class="fa-solid fa-arrow-right"></i>reviews</a>
+            
+          </div>
+
+          <div class="box">
+            <h3>newsletter</h3>
+            <p>subscribe for latest updates</p>
+            <input type="email" placeholder="your email" class="email">
+            <input type="submit" value="subscribe" class="btn">
+            <img src="images/payment.png" alt="" class="payment">
+            
+          </div>
+        </div>
+        
+        <div class="credit">Created By <span>Cyber Warriors</span> | All Rights Reserved</div>
+      </section>
+
+    <!-- ================footer section end ============== -->
+
+    <script
+      src="https://kit.fontawesome.com/032359a186.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
